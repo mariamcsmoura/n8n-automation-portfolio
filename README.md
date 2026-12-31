@@ -1,65 +1,62 @@
-:::writing{variant="standard" id="83721"}
-# Business Process Automation & Systems Integration
+# Maria Moura | Automation & Systems Integration
+
+**Business Process Automation · Financial Operations · Data Integration**
+
+[Português (BR)](README.pt-BR.md) · [Project index](PROJECTS.md) · [Security & privacy](SECURITY.md)
 
 ## About this portfolio
 
-This repository showcases real-world business process automation and systems integration projects developed to improve financial operations, data accuracy, and operational efficiency.
+A technical portfolio of real-world automation projects designed to improve data integrity, reduce repetitive operational tasks, and connect business systems. Each case study describes the problem, architecture, technologies, business rules, validation mechanisms, development stage, and future opportunities.
 
-The projects combine low-code automation, custom JavaScript, API integrations, browser automation, and cloud-based services.
+## Project portfolio
 
-## Technologies & Tools
+| Project | Technical focus | Maturity | Documentation |
+|---|---|---|---|
+| Card payment reconciliation | ERP API, XLSX parsing, deterministic matching and exception reporting | Implemented components; validation ongoing | [EN](projects/01-card-reconciliation/README.md) · [PT](projects/01-card-reconciliation/README.pt-BR.md) |
+| Financial data integration | Microsoft Graph, Excel, OneDrive, Google Sheets and incremental imports | Imports reported successful; incremental validation | [EN](projects/02-financial-data-integration/README.md) · [PT](projects/02-financial-data-integration/README.pt-BR.md) |
+| Operational auditing | Browser automation, webhooks, data normalization and routing | Execution reported; validation ongoing | [EN](projects/03-operational-audit/README.md) · [PT](projects/03-operational-audit/README.pt-BR.md) |
+| Accounts payable automation | ERP integration, category mapping and expense validation | In development | [EN](projects/04-accounts-payable/README.md) · [PT](projects/04-accounts-payable/README.pt-BR.md) |
+| Sales integration | REST API, Base64 decoding, PDF parsing and business mapping | Read-only parsing prototype | [EN](projects/05-sales-integration/README.md) · [PT](projects/05-sales-integration/README.pt-BR.md) |
+| Invoice monitoring | Reuse of reconciliation data, fiscal lookup and exception reporting | Pilot in development | [EN](projects/06-invoice-automation/README.md) · [PT](projects/06-invoice-automation/README.pt-BR.md) |
 
-- n8n
-- JavaScript
-- REST APIs
-- HTTP Requests
-- JSON
-- Playwright
-- Google Sheets
-- Microsoft Excel
-- Microsoft Graph API
-- OneDrive
-- Lovable
-- Webhooks
+## Architecture approach
 
-## Project Portfolio
+The diagram illustrates a common design pattern across the portfolio, rather than a single deployed workflow.
 
-| Project | Status |
+```mermaid
+flowchart LR
+    A[Source systems] --> B[n8n orchestration]
+    B --> C[Extract and normalize]
+    C --> D{Validate business rules}
+    D -->|Valid| E[Reports or destination systems]
+    D -->|Exception| F[Review and resolve]
+```
+
+## Technical competencies
+
+| Area | Technologies and practices |
 |---|---|
-| Credit Card Reconciliation | Implemented / Under validation |
-| Financial Data Integration | Implemented / Under validation |
-| Automated Operational Auditing | Under validation |
-| Accounts Payable Automation | In development |
-| Sales and CRM Integration | In development |
-| Invoice Automation | Planned / In development |
+| Automation | n8n, workflow orchestration, webhooks, browser automation with Playwright |
+| Development | JavaScript, JSON, expressions, PDF parsing, Base64 |
+| Integration | REST APIs, HTTP requests, OAuth 2.0, bearer authentication, Microsoft Graph API |
+| Data processing | Excel, OneDrive, Google Sheets, ETL, data mapping, reconciliation |
+| Reliability | Input validation, duplicate prevention, exception handling, simulation and human review |
+| Application integration | ERP systems and Lovable (planned destination for commercial integration) |
 
-## Technical Competencies
+## Evidence and maturity
 
-- Workflow architecture
-- Systems integration
-- Financial process automation
-- Data extraction and transformation
-- Business rule implementation
-- Data validation and reconciliation
-- Duplicate prevention
-- Error handling
-- Browser automation
-- API authentication
+Implemented components, prototypes, operational reports and future plans are distinguished throughout the case studies. A workflow existing in n8n is not, by itself, proof of successful production execution. No unmeasured time savings or financial results are presented as verified outcomes.
 
-## Security & Privacy
+## Security and privacy
 
-All public documentation and examples are anonymized. Credentials, personal information, confidential business data, and production financial records are excluded.
+This public repository contains documentation only. Production workflows, credentials, API tokens, personal data, private identifiers, internal URLs and real financial records are excluded. See [SECURITY.md](SECURITY.md).
 
-## Future Development
+## Roadmap
 
-- AI-powered operational agents
-- Intelligent anomaly detection
-- Automated financial analysis
-- Advanced workflow monitoring
+- Expand workflow validation and operational monitoring.
+- Document verified improvements and measurable operational outcomes.
+- Explore AI-assisted anomaly detection, exception classification and decision support, retaining human oversight and deterministic financial rules.
 
 ---
 
-Developed by **Maria Moura**
-
-Business Process Automation | Systems Integration | Financial Operations
-:::
+**Maria Moura** · Business Process Automation | Systems Integration | Financial Operations
