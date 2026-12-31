@@ -1,14 +1,26 @@
 # Maria Moura | Automation & Systems Integration
 
-**Business Process Automation · Financial Operations · Data Integration**
+**Business Intelligence · Application Development · Process Automation · Data Integration**
 
 [Português (BR)](README.pt-BR.md) · [Project index](PROJECTS.md) · [Security & privacy](SECURITY.md)
 
 ## About this portfolio
 
-A technical portfolio of real-world automation projects designed to improve data integrity, reduce repetitive operational tasks, and connect business systems. Each case study describes the problem, architecture, technologies, business rules, validation mechanisms, development stage, and future opportunities.
+A technical portfolio of real-world business applications and automation projects designed to improve data integrity, reduce repetitive operational tasks, and connect business systems. Each case study describes the problem, architecture, technologies, business rules, validation mechanisms, development stage, and future opportunities.
 
-## Project portfolio
+## Featured project — Premium Business Intelligence
+
+**Full-stack business management and analytics platform | Creator and developer: Maria Moura**
+
+Designed and developed end to end with Lovable (AI-assisted development), the application brings together commercial dashboards, sales and performance goals, payment tracking, Personal Class management, and HR/payroll workflows.
+
+**Technical stack:** React · TypeScript · TanStack Start · Supabase · Tailwind CSS · Recharts · Drizzle ORM
+
+**Status:** Published application; module-level validation and quantified outcomes not independently verified.
+
+[Explore the case study (EN)](projects/07-premium-business-intelligence/README.md) · [Documentação (PT-BR)](projects/07-premium-business-intelligence/README.pt-BR.md)
+
+## Automation projects
 
 | Project | Technical focus | Maturity | Documentation |
 |---|---|---|---|
@@ -21,7 +33,7 @@ A technical portfolio of real-world automation projects designed to improve data
 
 ## Architecture approach
 
-The diagram illustrates a common design pattern across the portfolio, rather than a single deployed workflow.
+The diagram illustrates a common design pattern across the automation projects, rather than a single deployed workflow.
 
 ```mermaid
 flowchart LR
@@ -41,7 +53,8 @@ flowchart LR
 | Integration | REST APIs, HTTP requests, OAuth 2.0, bearer authentication, Microsoft Graph API |
 | Data processing | Excel, OneDrive, Google Sheets, ETL, data mapping, reconciliation |
 | Reliability | Input validation, duplicate prevention, exception handling, simulation and human review |
-| Application integration | ERP systems and Lovable (planned destination for commercial integration) |
+| Application development | Lovable, React, TypeScript, TanStack, Supabase, Tailwind CSS, business intelligence and dashboards |
+| Application integration | ERP systems and planned n8n-to-Lovable commercial integration |
 
 ## Evidence and maturity
 
