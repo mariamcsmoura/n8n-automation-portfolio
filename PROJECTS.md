@@ -1,5 +1,11 @@
 # Project index
 
+## Business application
+
+- [Premium Business Intelligence](projects/07-premium-business-intelligence/README.md) | [Português](projects/07-premium-business-intelligence/README.pt-BR.md) — Published full-stack business management and analytics application, created by Maria Moura using Lovable; module-level validation not independently verified.
+
+## Automation projects
+
 - [Credit Card Reconciliation](projects/01-card-reconciliation/README.md) | [Português](projects/01-card-reconciliation/README.pt-BR.md) — Prototype implemented; settlement and deployment require validation.
 - [Financial Data Integration](projects/02-financial-data-integration/README.md) | [Português](projects/02-financial-data-integration/README.pt-BR.md) — Imports previously reported successful; incremental improvements under validation.
 - [Operational Auditing](projects/03-operational-audit/README.md) | [Português](projects/03-operational-audit/README.pt-BR.md) — Execution reported; full workflow not independently verified.
